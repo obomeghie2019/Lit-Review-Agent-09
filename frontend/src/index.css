@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  /* --- Accession palette --- */
+  --paper: #ede6d6;       /* manila drawer / desk surface */
+  --paper-deep: #e2d9c4;  /* recessed / tab wells */
+  --card: #faf6ec;        /* index card stock */
+  --card-line: #d8cdb4;   /* card ruling */
+  --ink: #20281f;         /* primary text, deep archive ink */
+  --ink-soft: #4b5346;    /* secondary text */
+  --oak: #5e4530;         /* drawer wood, borders */
+  --oak-soft: #8a6b4c;
+  --brass: #8c7a4b;       /* label-holder accent, hover states */
+  --brass-soft: #cdbd8f;
+  --stamp: #9c3b26;       /* oxide rubber-stamp red — selection only */
+  --stamp-soft: rgba(156, 59, 38, 0.1);
+  --shadow: rgba(32, 40, 31, 0.18);
+
+  --font-display: "Fraunces", serif;
+  --font-mono: "IBM Plex Mono", monospace;
+  --font-body: "Inter", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(94, 69, 48, 0.07) 1px, transparent 0);
+  background-size: 22px 22px;
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--stamp);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
